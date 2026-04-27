@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe5e5;
+}
+
+h1 {
+    font-family: 'Fredoka', sans-serif;
+}
+
+p {
+    font-family: 'Fredoka', sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+}
+
+.container .tenor-gif-embed {
+    max-width: 200px;
+    margin: auto;
+}
+
+.tenor-gif-embed {
+    max-width: 200px;
+    margin: 0 auto;
+    min-height: 200px; 
+}
+
+.container .btn {
+    display: flex;
+    gap: 25px;
+}
+
+
+.btn a {
+    text-decoration: none;
+    font-family: 'Fredoka', sans-serif;
+    color: white;
+    background: #ff6b81;
+    padding: 12px 25px;
+    border-radius: 12px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+    align-items: center;
+    width: 110px;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn a:hover {
+    background: #ff4757;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+a {
+    display: block;
+    margin: auto;
+}
